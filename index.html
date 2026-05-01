@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C2 English Proficiency Quiz</title>
+    <link rel="stylesheet" href="style.css"> <!-- Opsional: Tambahkan CSS sendiri -->
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f7f6; display: flex; justify-content: center; padding: 20px; }
+        .quiz-container { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); max-width: 600px; width: 100%; }
+        h1 { color: #2c3e50; font-size: 1.5rem; }
+        .question { margin-bottom: 20px; font-weight: 600; color: #34495e; }
+        .option { display: block; width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-radius: 6px; cursor: pointer; text-align: left; transition: 0.3s; }
+        .option:hover { background-color: #e1e8ed; }
+        .selected { background-color: #3498db !important; color: white; }
+        #next-btn { margin-top: 20px; padding: 10px 25px; background: #27ae60; color: white; border: none; border-radius: 5px; cursor: pointer; display: none; }
+        #result { font-weight: bold; margin-top: 20px; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container" id="quiz">
+    <h1>C2 Vocabulary & Idioms Quiz</h1>
+    <hr>
+    <div id="question-container">
+        <p class="question" id="question">Memuat pertanyaan...</p>
+        <div id="answer-buttons">
+            <!-- Pilihan jawaban akan muncul di sini -->
+        </div>
+    </div>
+    <button id="next-btn">Next Question</button>
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
